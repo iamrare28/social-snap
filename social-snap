@@ -1,0 +1,6 @@
+git init
+git add.
+git commit -m "Initial commit - Social Snap"
+git branch -M main
+git remote add origin https://github.com/iamrare28/social-snap.git
+git push -u origin main
